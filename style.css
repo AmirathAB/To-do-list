@@ -1,0 +1,75 @@
+/* CONSERVEZ TOUT LE CSS PRÉCÉDENT, et ajoutez/modifiez ceci : */
+
+/* Assurez-vous que les éléments de liste sont en mode flex pour aligner les boutons */
+.task-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    flex-wrap: wrap; /* Permet aux éléments de passer à la ligne (pour l'input de délai) */
+}
+
+/* Conteneur des boutons spécifiques à chaque tâche */
+.task-actions {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+/* Style pour l'input de délai */
+.delay-input-section {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    margin-top: 5px;
+    width: 100%; /* Prend toute la largeur si nécessaire */
+    padding-top: 5px;
+}
+
+.delay-input-section input[type="number"] {
+    max-width: 60px;
+    padding: 5px;
+    border: 1px solid #2196F3;
+    border-radius: 4px;
+}
+
+.delay-input-section button {
+    padding: 5px 10px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Styles des boutons de la tâche */
+.action-btn {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.fait-btn {
+    background-color: #4CAF50; /* Vert */
+    color: white;
+}
+
+.todo-btn {
+    background-color: #f39c12; /* Orange */
+    color: white;
+}
+
+.check-mark {
+    color: #4CAF50;
+    font-size: 1.2em;
+    margin-right: 5px;
+    font-weight: bold;
+}
+
+.done .task-text {
+    text-decoration: line-through;
+    color: #888;
+}
